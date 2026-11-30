@@ -236,7 +236,7 @@ class MainActivity : Activity() {
                 val h = (w * previewSize.width.toFloat() / previewSize.height).toInt()
                 textureView.layoutParams = FrameLayout.LayoutParams(w, h, Gravity.CENTER)
             }
-            textureView.scaleX = if (facingBack) 1f else -1f
+            textureView.scaleX = if (facingBack) 1f else 1f
         }
 
         manager.openCamera(id, object : CameraDevice.StateCallback() {
